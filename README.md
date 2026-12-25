@@ -1,5 +1,7 @@
 # Robust and Fair AI-Generated Text Detection
 
+[![tests](https://github.com/Eesa-11/robust-fair-ai-text-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/Eesa-11/robust-fair-ai-text-detection/actions/workflows/tests.yml)
+
 Do AI-text detectors still work on text from a generator they never saw, and do they
 unfairly flag essays by non-native (L2) English writers? This project compares classical
 and transformer detectors on both questions and tests a fix: a RoBERTa detector with
