@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frozen RoBERTa activations (several GB, rebuilt by step 4)
+data/*/cache/
+# Code-test outputs, rebuilt by run_all.py --check
+data/smoke/
+results/smoke/
+*.tmp
+*.partial.npy
+
+# Local logs
+setup_log*.txt
+
+# OS / editors
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

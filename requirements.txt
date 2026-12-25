@@ -1,0 +1,7 @@
+# PyTorch is installed by 1_SETUP.bat (CPU or CUDA build, depending on the machine)
+transformers==5.27.1
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pytest==9.2.0

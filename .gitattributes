@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+# data: keep bytes exactly as they are
+*.csv -text
+*.json -text
+*.zip binary
+*.npy binary
+*.png binary
+*.pdf binary
+*.pptx binary
